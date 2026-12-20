@@ -9,8 +9,8 @@ Draw a line through the sky and a koi will play it back. Draw a second line acro
 You'll need an **Apple silicon Mac running macOS 15 or later**, a recent Xcode toolchain with Swift 6 and the macOS SDK, and a writable folder for the checkout.
 
 ```sh
-git clone https://github.com/mmarufov/freedome.git
-cd freedome
+git clone https://github.com/mmarufov/vesper.git
+cd vesper
 ./build.sh
 open Vesper.app
 ```
